@@ -1,0 +1,5 @@
+*.class
+
+# files the exercise programs write when you run them (they hold what you typed in)
+exercises/exercise-1/PersonalData.txt
+exercises/exercise-1/Data2.txt
