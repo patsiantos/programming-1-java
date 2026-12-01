@@ -219,13 +219,16 @@ public class ArrayNumberSequence implements NumberSequence
     public void removeAt (int position)
         throws IndexOutOfBoundsException, IllegalStateException
     {
+        // Same order as LinkedNumberSequence: a bad position is reported
+        // first, so both classes throw the same exception for the same call.
+        if (position < 0 || position > numbers.length - 1)
+        {
+            throw new IndexOutOfBoundsException("This position is not in the sequence");
+        }
+
         if (numbers.length == 2)
             throw new IllegalStateException("Only 2 numbers in the sequence");
 
-        if (position < 0 || position > numbers.length - 1)
-        {
-            throw new IndexOutOfBoundsException("This postition is not in the sequence");
-        }
         double helper[] = new double[numbers.length - 1];
 
         for (int i = 0; i < position; i++)

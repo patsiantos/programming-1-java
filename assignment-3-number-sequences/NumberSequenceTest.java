@@ -41,7 +41,7 @@ class NumberSequenceTest
 
         out.println("is increasing: " + sequence.isIncreasing());
         out.println("is decreasing: " + sequence.isDecreasing());
-        out.println("containts 16.0: " + sequence.contains(16.0));
+        out.println("contains 16.0: " + sequence.contains(16.0));
 
         out.println();
 
@@ -58,7 +58,7 @@ class NumberSequenceTest
         out.println();
 
         out.println("corresponding array: ");
-        sequence.asArray();
-        out.println(sequence.toString());
+        double[] array = sequence.asArray();
+        out.println(java.util.Arrays.toString(array));
     }
 }
